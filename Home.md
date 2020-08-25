@@ -13,3 +13,5 @@ Install CLI
 * sudo ./aws/install
 * aws --version
 
+https://docs.docker.com/engine/install/centos/
+
