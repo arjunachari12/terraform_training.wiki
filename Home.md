@@ -13,5 +13,17 @@ Install CLI
 * sudo ./aws/install
 * aws --version
 
+Install Docker
+
 https://docs.docker.com/engine/install/centos/
+
+* sudo yum install -y yum-utils
+* sudo yum-config-manager \
+    --add-repo \
+    https://download.docker.com/linux/centos/docker-ce.repo
+Sudo -i
+* sudo yum install docker-ce docker-ce-cli containerd.io
+* sudo systemctl start docker
+* sudo docker run hello-world
+
 
