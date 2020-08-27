@@ -17,6 +17,14 @@ Install Docker
 
 https://docs.docker.com/engine/install/centos/
 
+Samples codes
+
+https://github.com/arjunachari12/Terraform-Crash-Course
+https://github.com/arjunachari12/terraform-course
+https://github.com/arjunachari12/terraform-guides
+https://github.com/arjunachari12/ansible-terraform
+
+
 * sudo yum install -y yum-utils
 * sudo yum-config-manager \
     --add-repo \
